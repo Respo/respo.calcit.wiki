@@ -18,6 +18,7 @@
 | `respo.comp.space`   | [`comp-space` or `=<`](comp-space) |
 | `respo.comp.inspect` | [`comp-inspect`](comp-inspect)     |
 | `respo.render.html`  | [`make-string`](make-string)       |
+| `respo.css`          | [`defstyle`](defstyle)             |
 
 ### Lower level APIs
 
